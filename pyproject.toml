@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probformer"
+version = "0.1.0"
+description = "Training-free probabilistic tokens for generative Transformers"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4", "diffusers==0.35.2", "transformers==4.57.3",
+    "accelerate>=0.31", "sentencepiece", "protobuf", "safetensors", "pillow"
+]
+
+[project.scripts]
+probformer = "probformer.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "licenses/*.txt"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 105
