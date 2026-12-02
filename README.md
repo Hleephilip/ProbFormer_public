@@ -40,7 +40,7 @@ from probformer import ProbFormer
 
 model = ProbFormer.from_pretrained(os.environ["FLUX_CHECKPOINT"], task="img-diversify")
 images = model.generate("a photo of a refrigerator", seed=0, num_images=2)
-images[0].save("blue_tv.png")
+images[0].save("refrigerator.png")
 ```
 
 ## Acknowledgments
@@ -53,4 +53,4 @@ We thank the authors of the following projects for releasing their code and mode
 - [Stability AI](https://huggingface.co/stabilityai/stable-diffusion-3-medium)
 - [Black Forest Labs](https://github.com/black-forest-labs/flux)
 
-The ProbFormer code is released under the [MIT License](LICENSE). An upstream [MIT copyright notice](licenses/importance-token-merge-MIT.txt) is included for the FLUX moment implementation. Model weights are distributed by their respective authors under the terms listed on the model pages.
+The ProbFormer code is released under the [MIT License](LICENSE). An upstream [MIT copyright notice](licenses/importance-token-merge-MIT.txt) is included.
