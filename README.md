@@ -20,7 +20,7 @@ probformer img-refine --checkpoint "$SD3_CHECKPOINT" --prompt "Octagon-shaped Ju
 probformer img-refine --checkpoint "$SD3_CHECKPOINT" --prompt "Octagon-shaped Jupiter" --seed 0 --method base --output-dir outputs/sd3_base
 ```
 
-Both commands produce one 1024 × 1024 image.
+Both commands produce one 1024 × 1024 image
 
 ## Image diversification
 
@@ -31,6 +31,9 @@ probformer img-diversify --checkpoint "$FLUX_CHECKPOINT" --prompt "a photo of a 
 
 Each command generates eight 512 × 512 images sequentially from seeds 0 through 7.
 
+## Video refinement
+
+Coming soon!
 
 ## Python API
 
