@@ -1,8 +1,21 @@
-# ProbFormer: Probabilistic Transformers for Generative Models
+<h1 align="center">ProbFormer: Probabilistic Transformers for Generative Models</h1>
 
-[Hyunsoo Lee](http://hleephilip.github.io/) · [Jihwan Kim](http://jjihwan.github.io/) · [Sanghyeok Chu](https://sanghyeokchu.github.io/) · [Jin Young Choi](https://scholar.google.com/citations?user=LRCLJfwAAAAJ&hl=en) · [Sungsu Hur](https://scholar.google.com/citations?user=pjRhvEYAAAAJ&hl=en) · [Bohyung Han](https://cv.snu.ac.kr/index.php/~bhhan/)
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.05810"><img src="https://img.shields.io/badge/arXiv-2612.05810-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
+  <a href="https://hleephilip.github.io/ProbFormer/"><img src="https://img.shields.io/badge/Project-Website-2563EB?style=for-the-badge" alt="Project Website"></a>
+</p>
 
-ProbFormer models uncertainty in the tokens of a pretrained generative Transformer. It estimates token variance at an intermediate block and propagates it alongside the native token features. Image refinement uses this signal to select patches for correction. Image diversification uses it to sample intermediate image tokens.
+<p align="center">
+  <a href="http://hleephilip.github.io/">Hyunsoo Lee</a> · <a href="http://jjihwan.github.io/">Jihwan Kim</a> · <a href="https://sanghyeokchu.github.io/">Sanghyeok Chu</a> · <a href="https://scholar.google.com/citations?user=LRCLJfwAAAAJ&amp;hl=en">Jin Young Choi</a> · <a href="https://scholar.google.com/citations?user=pjRhvEYAAAAJ&amp;hl=en">Sungsu Hur</a> · <a href="https://cv.snu.ac.kr/index.php/~bhhan/">Bohyung Han</a>
+</p>
+
+
+<p align="center">
+  <img src="assets/ProbFormer_teaser.gif" alt="ProbFormer teaser" width="800">
+</p>
+
+ProbFormer models uncertainty in the tokens of a pretrained generative Transformer. It estimates token variance at an intermediate transformer block and propagates it alongside the native token features. Image refinement uses this signal to select tokens for correction. Image diversification uses it to sample intermediate image tokens.
+
 
 ## Installation
 
