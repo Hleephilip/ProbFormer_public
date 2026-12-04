@@ -56,4 +56,4 @@ We thank the authors of the following projects for releasing their code and mode
 - [Stability AI](https://huggingface.co/stabilityai/stable-diffusion-3-medium)
 - [Black Forest Labs](https://github.com/black-forest-labs/flux)
 
-The ProbFormer code is released under the [MIT License](LICENSE). An upstream [MIT copyright notice](licenses/importance-token-merge-MIT.txt) is included.
+The ProbFormer code is released under the [MIT License](LICENSE). 
