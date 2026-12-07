@@ -29,8 +29,8 @@ probformer --help
 ## Image refinement
 
 ```bash
-probformer img-refine --checkpoint "$SD3_CHECKPOINT" --prompt "Octagon-shaped Jupiter" --seed 0 --output-dir outputs/sd3_ours
-probformer img-refine --checkpoint "$SD3_CHECKPOINT" --prompt "Octagon-shaped Jupiter" --seed 0 --method base --output-dir outputs/sd3_base
+probformer img-refine --checkpoint "$SD3_CHECKPOINT" --prompt "Cylinder-shaped Mercury" --seed 0 --output-dir outputs/sd3_ours
+probformer img-refine --checkpoint "$SD3_CHECKPOINT" --prompt "Cylinder-shaped Mercury" --seed 0 --method base --output-dir outputs/sd3_base
 ```
 
 Both commands produce one 1024 × 1024 image
