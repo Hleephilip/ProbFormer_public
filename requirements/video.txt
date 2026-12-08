@@ -1,0 +1,11 @@
+# Runtime constraints for the video environment on Linux / Python 3.10.
+torch==2.11.0+cu128
+triton==3.6.0
+diffusers==0.35.2
+transformers==4.57.3
+accelerate==1.15.0
+huggingface-hub==0.36.2
+numpy==1.26.4
+ftfy==6.3.1
+imageio==2.38.0
+imageio-ffmpeg==0.6.0

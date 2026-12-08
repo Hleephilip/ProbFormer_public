@@ -14,6 +14,12 @@ class ProbFormer:
 
     @classmethod
     def from_pretrained(cls, checkpoint, *, task, cpu_offload=False, local_files_only=False):
+        if task == "video-refine":
+            from .applications.video_refine import VideoRefinement
+
+            if cpu_offload:
+                raise ValueError("video-refine requires a single CUDA GPU with resident denoisers.")
+            return VideoRefinement.from_pretrained(checkpoint, local_files_only=local_files_only)
         models = {"img-refine": StableDiffusion3Pipeline, "img-diversify": FluxPipeline}
         if task not in models:
             raise ValueError(f"Unknown generation task: {task}")

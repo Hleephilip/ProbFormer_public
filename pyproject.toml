@@ -14,6 +14,9 @@ dependencies = [
     "accelerate>=0.31", "sentencepiece", "protobuf", "safetensors", "pillow"
 ]
 
+[project.optional-dependencies]
+video = ["ftfy", "imageio", "imageio-ffmpeg", "triton; sys_platform == 'linux'"]
+
 [project.scripts]
 probformer = "probformer.cli:main"
 
