@@ -125,3 +125,15 @@ We thank the authors of the following projects for releasing their code and mode
 - [Black Forest Labs](https://github.com/black-forest-labs/flux)
 
 The ProbFormer code is released under the [MIT License](LICENSE). 
+
+
+## Citation
+
+```bibtex
+@article{lee2026probabilistic,
+  title={Probabilistic Transformers for Generative Models},
+  author={Lee, Hyunsoo and Kim, Jihwan and Chu, Sanghyeok and Choi, Jin Young and Hur, Sungsu and Han, Bohyung},
+  journal={arXiv:2612.05810},
+  year={2026}
+}
+```
